@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akash K A - Developer & Analyst</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor">
+        <div class="cursor-inner"></div>
+    </div>
+
+    <!-- Particle Background -->
+    <div class="particles-container" id="particles"></div>
+
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <div class="loading-text">
+                <span class="loading-letter">L</span>
+                <span class="loading-letter">o</span>
+                <span class="loading-letter">a</span>
+                <span class="loading-letter">d</span>
+                <span class="loading-letter">i</span>
+                <span class="loading-letter">n</span>
+                <span class="loading-letter">g</span>
+            </div>
+            <div class="loading-progress">
+                <div class="loading-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="#home" class="brand-link">
+                    <span class="brand-text">AKA</span>
+                </a>
+            </div>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link" data-section="home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link" data-section="about">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+                </li>
+            </ul>
+
+            <div class="nav-controls">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">
+                            <span class="hero-line animate-reveal">Hi, I'm</span>
+                            <span class="hero-line animate-reveal" data-delay="200">
+                                <span class="hero-name">Akash K A</span>
+                            </span>
+                        </h1>
+                        <div class="hero-subtitle">
+                            <span class="typing-text" id="typingText">Developer & Analyst</span>
+                            <span class="cursor-blink">|</span>
+                        </div>
+                        <p class="hero-description animate-reveal" data-delay="600">
+                            Passionate developer and data analyst with expertise in creating impactful solutions through code and data insights. Specialized in full-stack development, data visualization, and machine learning.
+                        </p>
+                        <div class="hero-buttons animate-reveal" data-delay="800">
+                            <a href="#projects" class="btn btn--primary btn-magnetic">
+                                <span class="btn-text">View My Work</span>
+                                <span class="btn-arrow">→</span>
+                            </a>
+                            <a href="#contact" class="btn btn--outline btn-magnetic">
+                                <span class="btn-text">Get In Touch</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-visual">
+                        <div class="hero-avatar animate-reveal" data-delay="400">
+                            <div class="avatar-container">
+                                <div class="avatar-bg"></div>
+                                <div class="avatar-image">
+                                    <div class="placeholder-avatar">AKA</div>
+                                </div>
+                                <div class="avatar-ring"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="floating-elements">
+                            <div class="floating-element" data-speed="2">🐍</div>
+                            <div class="floating-element" data-speed="3">⚛️</div>
+                            <div class="floating-element" data-speed="1.5">📊</div>
+                            <div class="floating-element" data-speed="2.5">🤖</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="scroll-indicator">
+                    <div class="scroll-line"></div>
+                    <span class="scroll-text">Scroll to explore</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title animate-reveal">About Me</h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-text">
+                        <p class="about-paragraph animate-reveal" data-delay="200">
+                            I'm a passionate developer and data analyst based in Kerala, India. With a strong foundation in programming and analytics, I create solutions that bridge the gap between complex data and actionable insights.
+                        </p>
+                        <p class="about-paragraph animate-reveal" data-delay="400">
+                            My journey in technology started with a curiosity about how data can tell stories and drive decisions. Today, I specialize in full-stack development, machine learning, and creating compelling data visualizations.
+                        </p>
+                        
+                        <div class="contact-info animate-reveal" data-delay="600">
+                            <div class="contact-item">
+                                <span class="contact-icon">📍</span>
+                                <span class="contact-text">Kuruppassery house, Anapuzha, Kodungallur, Thrissur</span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">📞</span>
+                                <span class="contact-text">+91 8157943769</span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">✉️</span>
+                                <span class="contact-text">akashakhilesh087@gmail.com</span>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links animate-reveal" data-delay="800">
+                            <a href="https://www.linkedin.com/in/akash-k-a-6235b1224/" target="_blank" class="social-link btn-magnetic">
+                                <span class="social-icon">💼</span>
+                                <span class="social-text">LinkedIn</span>
+                            </a>
+                            <a href="https://github.com/akashakhilesh" target="_blank" class="social-link btn-magnetic">
+                                <span class="social-icon">🔗</span>
+                                <span class="social-text">GitHub</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title animate-reveal">Skills & Expertise</h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="skills-grid">
+                    <div class="skill-card animate-reveal" data-delay="100">
+                        <div class="skill-header">
+                            <span class="skill-icon">🐍</span>
+                            <span class="skill-name">Python</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-skill="90"></div>
+                        </div>
+                        <span class="skill-level">90%</span>
+                    </div>
+                    
+                    <div class="skill-card animate-reveal" data-delay="200">
+                        <div class="skill-header">
+                            <span class="skill-icon">🟨</span>
+                            <span class="skill-name">JavaScript</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-skill="85"></div>
+                        </div>
+                        <span class="skill-level">85%</span>
+                    </div>
+                    
+                    <div class="skill-card animate-reveal" data-delay="300">
+                        <div class="skill-header">
+                            <span class="skill-icon">⚛️</span>
+                            <span class="skill-name">React</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-skill="80"></div>
+                        </div>
+                        <span class="skill-level">80%</span>
+                    </div>
+                    
+                    <div class="skill-card animate-reveal" data-delay="400">
+                        <div class="skill-header">
+                            <span class="skill-icon">📊</span>
+                            <span class="skill-name">Power BI</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-skill="85"></div>
+                        </div>
+                        <span class="skill-level">85%</span>
+                    </div>
+                    
+                    <div class="skill-card animate-reveal" data-delay="500">
+                        <div class="skill-header">
+                            <span class="skill-icon">🗄️</span>
+                            <span class="skill-name">SQL</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-skill="90"></div>
+                        </div>
+                        <span class="skill-level">90%</span>
+                    </div>
+                    
+                    <div class="skill-card animate-reveal" data-delay="600">
+                        <div class="skill-header">
+                            <span class="skill-icon">🤖</span>
+                            <span class="skill-name">Machine Learning</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-skill="75"></div>
+                        </div>
+                        <span class="skill-level">75%</span>
+                    </div>
+                    
+                    <div class="skill-card animate-reveal" data-delay="700">
+                        <div class="skill-header">
+                            <span class="skill-icon">📈</span>
+                            <span class="skill-name">Data Visualization</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-skill="90"></div>
+                        </div>
+                        <span class="skill-level">90%</span>
+                    </div>
+                    
+                    <div class="skill-card animate-reveal" data-delay="800">
+                        <div class="skill-header">
+                            <span class="skill-icon">🌐</span>
+                            <span class="skill-name">HTML/CSS</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-skill="95"></div>
+                        </div>
+                        <span class="skill-level">95%</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title animate-reveal">Featured Projects</h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="projects-grid">
+                    <div class="project-card animate-reveal" data-delay="100">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/akashakhilesh/tata-internship/tree/main" target="_blank" class="project-link btn-magnetic">
+                                        <span class="link-icon">🔗</span>
+                                        <span class="link-text">View Code</span>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-bg" style="background: linear-gradient(135deg, #0066CC, #004C99);"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">TATA Virtual Internship</h3>
+                            <p class="project-subtitle">Data Visualisation: Empowering Business with Effective Insights</p>
+                            <p class="project-description">Comprehensive data visualization project focusing on business intelligence and analytics using advanced visualization techniques.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">Python</span>
+                                <span class="project-tag">Data Analysis</span>
+                                <span class="project-tag">Visualization</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card animate-reveal" data-delay="200">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/akashakhilesh/pwc-internship" target="_blank" class="project-link btn-magnetic">
+                                        <span class="link-icon">🔗</span>
+                                        <span class="link-text">View Code</span>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-bg" style="background: linear-gradient(135deg, #FF6B35, #E55A2B);"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">PWC Virtual Internship</h3>
+                            <p class="project-subtitle">Power BI in Data Analytics in Virtual Case Experience</p>
+                            <p class="project-description">Advanced Power BI implementation for comprehensive data analytics and business intelligence reporting.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">Power BI</span>
+                                <span class="project-tag">Data Analytics</span>
+                                <span class="project-tag">DAX</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card animate-reveal" data-delay="300">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/akashakhilesh/world-co2-emission" target="_blank" class="project-link btn-magnetic">
+                                        <span class="link-icon">🔗</span>
+                                        <span class="link-text">View Code</span>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-bg" style="background: linear-gradient(135deg, #00B98E, #009A75);"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">World CO2 Emission Dashboard</h3>
+                            <p class="project-subtitle">Interactive Environmental Data Analysis</p>
+                            <p class="project-description">Interactive dashboard analyzing global CO2 emissions from 1788-2020 using Python for environmental insights.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">Python</span>
+                                <span class="project-tag">Dashboard</span>
+                                <span class="project-tag">Plotly</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card animate-reveal" data-delay="400">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/akashakhilesh/calculator" target="_blank" class="project-link btn-magnetic">
+                                        <span class="link-icon">🔗</span>
+                                        <span class="link-text">View Code</span>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-bg" style="background: linear-gradient(135deg, #8B5CF6, #7C3AED);"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">React Calculator</h3>
+                            <p class="project-subtitle">Modern Web Application</p>
+                            <p class="project-description">A sleek and responsive calculator application built with ReactJS showcasing modern frontend development practices.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">React</span>
+                                <span class="project-tag">JavaScript</span>
+                                <span class="project-tag">CSS</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card animate-reveal" data-delay="500">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/akashakhilesh/identify-locaion-in-asia" target="_blank" class="project-link btn-magnetic">
+                                        <span class="link-icon">🔗</span>
+                                        <span class="link-text">View Code</span>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-bg" style="background: linear-gradient(135deg, #F59E0B, #D97706);"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Location Identifier</h3>
+                            <p class="project-subtitle">Machine Learning Image Recognition</p>
+                            <p class="project-description">Machine learning project that identifies different locations in Asia from images using advanced computer vision techniques.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">Machine Learning</span>
+                                <span class="project-tag">Computer Vision</span>
+                                <span class="project-tag">TensorFlow</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card animate-reveal" data-delay="600">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="https://github.com/akashakhilesh/sales" target="_blank" class="project-link btn-magnetic">
+                                        <span class="link-icon">🔗</span>
+                                        <span class="link-text">View Code</span>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="project-bg" style="background: linear-gradient(135deg, #EF4444, #DC2626);"></div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Data Analysis with SQL</h3>
+                            <p class="project-subtitle">Sales Data Analytics</p>
+                            <p class="project-description">Comprehensive analysis of sales datasets using SQL for business insights and data-driven decision making.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">SQL</span>
+                                <span class="project-tag">Data Analysis</span>
+                                <span class="project-tag">Database</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title animate-reveal">Experience</h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="timeline">
+                    <div class="timeline-item animate-reveal" data-delay="200">
+                        <div class="timeline-marker">
+                            <span class="timeline-icon">💼</span>
+                        </div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Data Analyst Intern</h3>
+                            <h4 class="timeline-company">TATA Group</h4>
+                            <span class="timeline-period">2023</span>
+                            <p class="timeline-description">Worked on data visualization and business intelligence projects, creating impactful insights for business decisions.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item animate-reveal" data-delay="400">
+                        <div class="timeline-marker">
+                            <span class="timeline-icon">📊</span>
+                        </div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Power BI Developer</h3>
+                            <h4 class="timeline-company">PWC</h4>
+                            <span class="timeline-period">2023</span>
+                            <p class="timeline-description">Developed comprehensive dashboards and analytics solutions using Power BI for enhanced business intelligence.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title animate-reveal">Let's Work Together</h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-card animate-reveal" data-delay="200">
+                            <div class="contact-card-header">
+                                <span class="contact-card-icon">📧</span>
+                                <h3 class="contact-card-title">Email</h3>
+                            </div>
+                            <p class="contact-card-text">akashakhilesh087@gmail.com</p>
+                        </div>
+                        
+                        <div class="contact-card animate-reveal" data-delay="300">
+                            <div class="contact-card-header">
+                                <span class="contact-card-icon">📱</span>
+                                <h3 class="contact-card-title">Phone</h3>
+                            </div>
+                            <p class="contact-card-text">+91 8157943769</p>
+                        </div>
+                        
+                        <div class="contact-card animate-reveal" data-delay="400">
+                            <div class="contact-card-header">
+                                <span class="contact-card-icon">🌐</span>
+                                <h3 class="contact-card-title">Social</h3>
+                            </div>
+                            <div class="contact-social">
+                                <a href="https://www.linkedin.com/in/akash-k-a-6235b1224/" target="_blank" class="contact-social-link btn-magnetic">LinkedIn</a>
+                                <a href="https://github.com/akashakhilesh" target="_blank" class="contact-social-link btn-magnetic">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-container animate-reveal" data-delay="500">
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name" class="form-label">Name</label>
+                                    <input type="text" id="name" name="name" class="form-control" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" id="email" name="email" class="form-control" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Subject</label>
+                                <input type="text" id="subject" name="subject" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea id="message" name="message" class="form-control" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--primary btn--full-width btn-magnetic">
+                                <span class="btn-text">Send Message</span>
+                                <span class="btn-arrow">→</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">&copy; 2025 Akash K A. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="https://www.linkedin.com/in/akash-k-a-6235b1224/" target="_blank" class="footer-link btn-magnetic">LinkedIn</a>
+                    <a href="https://github.com/akashakhilesh" target="_blank" class="footer-link btn-magnetic">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
